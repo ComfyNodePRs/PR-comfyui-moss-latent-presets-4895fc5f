@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-moss-latent-presets"
+description = "Empty latent presets for MOSS-Image in square, portrait, and landscape sizes."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/TipsyAI/comfyui-moss-latent-presets"
+
+[tool.comfy]
+PublisherId = "tipsyai"
+DisplayName = "MOSS Latent Preset"
